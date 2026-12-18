@@ -11,3 +11,7 @@ The Flight Booking Aggregator API provides a unified interface for searching fli
 - Cancellation and Refunds
 
 ![Architecture](architecture/system-overview.png)
+
+For detailed architecture, component interactions,
+and system workflows, refer to:
+![System Overview](architecture/system-overview.md)

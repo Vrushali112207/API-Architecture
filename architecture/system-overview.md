@@ -62,5 +62,4 @@ Airline Provider APIs
 Payment Gateway APIs
 Email Service Providers
 SMS Gateway Providers
-### Architecture Diagram
-Refer to the architecture diagram for a visual representation of system components and data flow.
+

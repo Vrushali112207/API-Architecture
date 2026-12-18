@@ -10,6 +10,9 @@ The Flight Booking Aggregator API provides a unified interface for searching fli
 - Ticket Generation
 - Cancellation and Refunds
 
+### Architecture Diagram
+Refer to the architecture diagram for a visual representation of system components and data flow.
+
 ![Architecture](architecture/system-overview.png)
 
 For detailed system overview, component interactions,

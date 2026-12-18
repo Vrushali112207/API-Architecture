@@ -15,6 +15,7 @@ and system workflows, refer to [System Overview](architecture/system-overview.md
 
 ### Architecture Diagram
 Refer to the architecture diagram for a visual representation of system components and data flow.
-![Architecture](architecture/system-overview.png)
+
+  ![Architecture](architecture/system-overview.png)
 
 

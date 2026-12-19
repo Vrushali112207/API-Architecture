@@ -11,8 +11,6 @@
 **Document Status:**  Draft  
 **Author:**  Vrushali Sharma 
 
-## Purpose 
-
 The Flight Booking Aggregator API provides a unified interface for searching flights, 
 creating bookings, processing payments, and generating e-tickets across multiple airline providers.
 

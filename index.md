@@ -1,7 +1,3 @@
-## API Architecture Overview
-
-### Document Information
-
 **Document ID:** FBA-SOD-001  
 **Document Version:** 1.0  
 **Document Type:**  API Architecture Overview   

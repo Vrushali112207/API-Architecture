@@ -1,12 +1,12 @@
 # Flight Booking Aggregator API
 
-## System Overview and Architecture Document
+## API Architecture Overview
 
 ### Document Information
 
 **Document ID:** FBA-SOD-001  
 **Document Version:** 1.0  
-**Document Type:**  System Overview and Architecture  
+**Document Type:**  API Architecture Overview   
 **Project Name:**  Flight Booking Aggregator API  
 **Document Status:**  Draft  
 **Author:**  Vrushali Sharma 

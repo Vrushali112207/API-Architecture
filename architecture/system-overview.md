@@ -13,6 +13,7 @@ The purpose of the Flight Booking Aggregator is to:
 - Support booking and ticketing workflows.
 - Process payments securely through external payment gateways.
 - Deliver booking confirmations and e-tickets to customers.
+
 ## Components
 
 ### Client Applications

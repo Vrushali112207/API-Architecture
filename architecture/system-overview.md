@@ -1,3 +1,5 @@
+## System Overview
+
 ## Introduction
 
 The Flight Booking Aggregator API provides a unified platform for searching flights, creating bookings, processing payments, and generating electronic tickets across multiple airline providers. The system acts as an intermediary between client applications and external airline services, simplifying travel booking integrations through a single API interface.
@@ -12,6 +14,7 @@ The purpose of the Flight Booking Aggregator is to:
 - Process payments securely through external payment gateways.
 - Deliver booking confirmations and e-tickets to customers.
 ## Components
+
 ### Client Applications
 
 Client applications include web portals, mobile applications, and partner systems that consume the Flight Booking APIs.

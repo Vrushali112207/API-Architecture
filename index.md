@@ -1,5 +1,3 @@
-# Flight Booking Aggregator API
-
 ## API Architecture Overview
 
 ### Document Information
